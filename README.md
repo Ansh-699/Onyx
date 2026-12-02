@@ -42,6 +42,41 @@ program, Next.js frontend, and TxLINE data services.
 
 ---
 
+## Onyx v2: private betting
+
+A second product in the same repo: a shielded pari-mutuel pool for token-price
+markets ("Will SOL be at or above $150 at 13:00 UTC?"), resolved from CoinGecko.
+Users deposit fixed amounts of USDC, then bet, claim and withdraw with Groth16
+proofs made in the browser and sent by a relayer, so the chain never shows which
+wallet bet which side. Page: `/shield` ("Private" in the nav). Full design,
+measurements and deploy steps: [docs/SHIELD.md](docs/SHIELD.md).
+
+- **Hidden:** which deposit paid for which bet, every bet's side, who registered a
+  win, where winnings went, and losing bets entirely.
+- **Not hidden:** that a wallet deposited and the fixed amount; each market's
+  total pool; every withdrawal's amount, destination and time. With few users,
+  amounts and timing can still link a deposit to a withdrawal (`observer.mts`
+  linked 2 of 2 in the two-user test run).
+- **Trusted:** the resolver key posts CoinGecko's price at the deadline;
+  CoinGecko itself; the relayer to send (it cannot steal, the fee and destination
+  are bound by the proof); a single-contributor dev trusted setup, not fit for
+  mainnet.
+
+Measured on a local validator with real proofs: a bet is 941 bytes and about
+160,000 CU, proving takes 0.7 to 2.3 s in Node, and the two-user lifecycle
+paid out exactly the expected amounts with the vault ending at zero. The program
+(`programs/shield`, Pinocchio) is **not deployed**; deployment is a user step.
+
+**Built from Dec 1 2026 (CoinGecko track).** Everything above is new work dated
+Dec 3 2026 on branch `overhaul/v2`: the `bet` and `spend` circuits, the shield
+program and its LiteSVM suite, the `@onyx/shield` SDK (proving, indexer, wallet
+scan, CoinGecko client for public, demo and pro keys), the resolver and market
+scripts, the relay and state API routes, and the `/shield` page. CoinGecko
+endpoints used: `/coins/{id}/market_chart/range` to resolve and `/simple/price`
+for the live price beside each market.
+
+---
+
 ## The six-part story
 
 **1. Trustless settlement.** `settle_market` CPIs directly into TxLINE's
