@@ -1,0 +1,14 @@
+{
+  "name": "@onyx/shield",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "dependencies": {
+    "poseidon-lite": "0.3.0",
+    "snarkjs": "0.7.6"
+  }
+}

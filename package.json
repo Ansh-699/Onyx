@@ -6,6 +6,7 @@
   "workspaces": [
     "services/*",
     "clients/ts",
+    "clients/shield",
     "circuits",
     "app"
   ],
