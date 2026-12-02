@@ -33,6 +33,9 @@ jobs:
       - name: Build SBF binary (mollusk tests execute the real .so)
         working-directory: programs/onyx
         run: cargo build-sbf --tools-version v1.54
+      - name: Build the stub oracle the settle tests CPI into
+        working-directory: programs/onyx/tests/txoracle-stub
+        run: cargo build-sbf --tools-version v1.54 --sbf-out-dir ../../target/deploy
       - name: Program test suite
         working-directory: programs/onyx
         run: cargo test --release

@@ -61,6 +61,9 @@ pub enum OnyxError {
     /// missing, forged, expired, or bound to a different signer/authority/
     /// program.
     SessionInvalid = 6032,
+    /// settle_market before the market deadline, or with an oracle proof
+    /// timestamped before it.
+    SettleTooEarly = 6033,
     // ---- ONYX-internal (non-spec) codes, 7xxx range ----
     /// A supplied account did not match its expected PDA derivation.
     InvalidPda = 7000,

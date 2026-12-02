@@ -1,0 +1,19 @@
+[package]
+name = "txoracle-stub"
+version = "0.1.0"
+edition = "2021"
+description = "Test-only stand-in for txoracle validate_stat: returns the first byte of its one account's data"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pinocchio = "=0.9.3"
+
+[workspace]
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
