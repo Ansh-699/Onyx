@@ -30,3 +30,7 @@ app/.refine-relay.json
 # architect research working state (raw findings, screenshots)
 .architect/
 .playwright-mcp/
+
+# circuit build outputs and the downloaded powers of tau (circuits/build.sh)
+circuits/build/
+circuits/ptau/
