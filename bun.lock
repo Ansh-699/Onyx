@@ -54,8 +54,15 @@
       "name": "@onyx/shield",
       "version": "0.1.0",
       "dependencies": {
+        "@solana/spl-token": "^0.4.14",
+        "@solana/web3.js": "^1.98.4",
+        "buffer": "^6.0.3",
         "poseidon-lite": "0.3.0",
         "snarkjs": "0.7.6",
+      },
+      "devDependencies": {
+        "@types/node": "^22.10.0",
+        "typescript": "^5.9.2",
       },
     },
     "clients/ts": {
