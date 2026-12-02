@@ -63,7 +63,7 @@ action: 0 bet, 1 withdraw, 2 register, 3 redeem, 4 refund
 
 `recipient` is the USDC token account a withdraw pays (zeros otherwise), `relayer` the relayer's USDC token account (zeros for none), `mintInner` the `inner` of the note the program mints (0 when none). `pool` is the pool account address.
 
-The result is below 2^253 < p, so it is always a field element and the verifier's range check never rejects it. That is a reduction by truncation rather than `mod p`: it costs three bits of the 256 (collision resistance stays near 2^126) and saves big-integer arithmetic on chain. The SDK (`extDataHash` in `clients/shield`) implements it, and the program must match it byte for byte.
+The result is below 2^253 < p, so it is always a field element and the verifier's range check never rejects it. That is a reduction by truncation rather than `mod p`: it costs three bits of the 256 (collision resistance stays near 2^126) and saves big-integer arithmetic on chain. The SDK (`extDataHash`) and the program (`ext_data_hash`) both implement it.
 
 ## Changes from the first design, and why
 
@@ -95,7 +95,7 @@ The result is below 2^253 < p, so it is always a field element and the verifier'
 
 1. Downloads `powersOfTau28_hez_final_14.ptau` (Hermez, 2^14 constraints) from the URL in the snarkjs README and checks its blake2b-512 hash from the same README.
 2. Runs `snarkjs groth16 setup` (deterministic), then one phase-2 contribution with `snarkjs zkey beacon`, beacon `sha256("onyx-shield dev setup v1")`, 2^10 iterations.
-3. Exports the verifying keys as JSON and copies `bet.wasm`, `bet.zkey`, `spend.wasm`, `spend.zkey` to `app/public/zk/`.
+3. Exports the verifying keys as JSON and as Rust constants for groth16-solana (`programs/shield/src/vk.rs`, via `export-vk.mjs`), and copies `bet.wasm`, `bet.zkey`, `spend.wasm`, `spend.zkey` to `app/public/zk/`.
 
 **The beacon is public, so anyone can recompute the phase-2 secret and forge proofs.** That is acceptable for devnet only. Mainnet needs a multi-party phase-2 ceremony and new keys. Two runs produce byte-identical outputs; `build.sh` prints the sha256 of each.
 

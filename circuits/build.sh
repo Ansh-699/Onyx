@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Reproduces every circuit artifact: r1cs + wasm, the Groth16 keys from the
-# Hermez powers of tau plus a public deterministic phase-2 beacon, and the
-# browser proving files in app/public/zk.
+# Hermez powers of tau plus a public deterministic phase-2 beacon, the browser
+# proving files in app/public/zk, and the verifying keys in programs/shield.
 # DEV SETUP: the beacon is public, so anyone can derive the toxic waste and
 # forge proofs. Devnet only; mainnet needs a real phase-2 ceremony.
 set -euo pipefail
@@ -28,4 +28,5 @@ for c in bet spend; do
   cp "build/${c}_vkey.json" "$OUT/${c}_vkey.json"
 done
 
+node export-vk.mjs build/bet_vkey.json build/spend_vkey.json > ../programs/shield/src/vk.rs
 sha256sum "$OUT"/* | sed "s#$OUT/##"

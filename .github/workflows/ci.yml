@@ -40,6 +40,29 @@ jobs:
         working-directory: programs/onyx
         run: cargo test --release
 
+  shield:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install Solana toolchain (build-sbf)
+        run: |
+          curl -sSfL https://release.anza.xyz/v4.2.1/install | sh
+          echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
+      - name: SDK tests (prove and verify every action with the committed keys)
+        run: |
+          bun install --frozen-lockfile --filter @onyx/shield
+          cd clients/shield && node --test test/*.test.ts
+      - name: Build the shield program
+        working-directory: programs/shield
+        run: cargo build-sbf --tools-version v1.54 --sbf-out-dir ../../target/deploy
+      - name: Gate G0 (real proofs verify in the SBF program on LiteSVM)
+        working-directory: programs/shield
+        run: cargo test
+
   app:
     runs-on: ubuntu-latest
     steps:
