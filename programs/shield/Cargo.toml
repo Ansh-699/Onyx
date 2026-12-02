@@ -2,7 +2,7 @@
 name = "onyx-shield"
 version = "0.1.0"
 edition = "2021"
-description = "Onyx shielded betting pool (Pinocchio). Gate G0: Groth16 verify + Poseidon syscall"
+description = "Onyx shielded betting pool (Pinocchio)"
 publish = false
 
 [lib]
@@ -12,13 +12,17 @@ crate-type = ["cdylib", "lib"]
 groth16-solana = "=0.3.1"
 
 [target.'cfg(target_os = "solana")'.dependencies]
-pinocchio = "0.10"
+pinocchio = { version = "0.10", features = ["cpi"] }
+pinocchio-system = "0.5"
 
 [dev-dependencies]
 ark-bn254 = "0.5"
 light-poseidon = "0.4"
 litesvm = "0.16"
 serde_json = "1"
+sha2 = "0.10"
+solana-account = "4.3"
+solana-clock = "3.1.1"
 solana-instruction = "~3.4.0"
 solana-keypair = "3.1.2"
 solana-message = "4.2.4"

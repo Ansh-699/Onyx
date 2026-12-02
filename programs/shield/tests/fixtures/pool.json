@@ -1,0 +1,1165 @@
+{
+ "seed": 2,
+ "t0": "1000000",
+ "config": {
+  "denominations": [
+   "10000000",
+   "100000000"
+  ],
+  "stakes": [
+   "5000000",
+   "10000000"
+  ],
+  "maxFee": "250000",
+  "claimWindow": "3600",
+  "voidGrace": "86400"
+ },
+ "markets": [
+  {
+   "coingeckoId": "solana",
+   "comparator": 0,
+   "strike": "150000000000",
+   "closeTs": "1001000",
+   "deadlineTs": "1002000",
+   "price": "151250000000"
+  },
+  {
+   "coingeckoId": "jupiter-exchange-solana",
+   "comparator": 0,
+   "strike": "500000000",
+   "closeTs": "1001000",
+   "deadlineTs": "1002000",
+   "price": null
+  },
+  {
+   "coingeckoId": "bonk",
+   "comparator": 1,
+   "strike": "20000",
+   "closeTs": "1001000",
+   "deadlineTs": "1002000",
+   "price": "19000"
+  }
+ ],
+ "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+ "ops": [
+  {
+   "op": "deposit",
+   "user": 0,
+   "amount": "10000000",
+   "inner": "065bd54f2af741b516f2a309cde04504d6e22660249c03381993abf16ee051c3",
+   "vault": "10000000",
+   "owed": "10000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 0,
+   "amount": "100000000",
+   "inner": "24d4a9768b4dc7b0ab5eb41240f6193ee8fd87ded5b9e8efe8c26ede001d384f",
+   "vault": "110000000",
+   "owed": "110000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 1,
+   "amount": "100000000",
+   "inner": "114a13caca8cccdd210574f94c13cac5bccc871b0ba6cb53f540d9ff93fcdc16",
+   "vault": "210000000",
+   "owed": "210000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 1,
+   "amount": "10000000",
+   "inner": "15a48bc64008030fa26441abe3187c419ec1d8eb6c8a3d6c4feda9866e36eb1a",
+   "vault": "220000000",
+   "owed": "220000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 2,
+   "amount": "100000000",
+   "inner": "10101b44ead18676e29b9f08b6f358dd9039444bb6884cc0c37807e71712480c",
+   "vault": "320000000",
+   "owed": "320000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 2,
+   "amount": "100000000",
+   "inner": "1171810fcf72fa2364bb8a57c429193f6e99ffd3a8790b62ccb8f876ffe93b73",
+   "vault": "420000000",
+   "owed": "420000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 3,
+   "amount": "10000000",
+   "inner": "10420ff9e218f2fa51caf0d772248ad0476f5b93600b3b662f4be98e067d7268",
+   "vault": "430000000",
+   "owed": "430000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "deposit",
+   "user": 3,
+   "amount": "100000000",
+   "inner": "05330b260bb5c9a0ed1cd89020e386d0edfc361d06fd20423858ba0834771b84",
+   "vault": "530000000",
+   "owed": "530000000",
+   "markets": [
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet0",
+   "market": 0,
+   "data": "0e13bbf9ef4d41d945a9edc525fd77970be641a0ce61274415983950483fabf3b014ad81f09ae336bb51fe9fb9c3550db10c54638c4d89bbf584c81972ea090e711dacb1c599034c0d9b2626e6f0d573eb6c64d565e6463f3bf94df366f73e34c10b53a288df2e1f253edf2eba9cfe4d632f0eb4a7c33f8fd9782bb972f189d66125d29e60eb5179c1b554dd65a38ded14c648687864f51953bf8218419a624fff0dd0630ac7d0cc5caaddeb235175126865a2a8faa561a272dd8190e8af50473f27fb11e0da368a112260cbcdffc2bdfb8b32baa71d9b17925c7ef0f4b44706c50d9a1c8bbbd479f8bae97dd8cf5514b39805c8e41464682782e76ee912d236241926fdfd7a85f068e3ec8664aee65999e6cf20822f766c7e5a4ef30b757247712e50bb3c9cd4263e19d32661076461cc3bdca539bc825aadc61d73d5e476de922fa64410dec5607bc757a2a4ef9595b7ea87ad85918c0e9abc2fa5087c3b2c632ccf10dc348531397310726afcb7cba07d46b27c16b92cd7a52f97a3e3de096f026005108d5f4d34b16f1b3adb660ef2e9815420f01b146463988957200eb150404b4c00000000001027000000000000",
+   "nullifiers": [
+    "2e50bb3c9cd4263e19d32661076461cc3bdca539bc825aadc61d73d5e476de92",
+    "2fa64410dec5607bc757a2a4ef9595b7ea87ad85918c0e9abc2fa5087c3b2c63"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529990000",
+   "owed": "529990000",
+   "markets": [
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet1",
+   "market": 0,
+   "data": "0e1303a337369b21827f3072d220c737b74f00ebd86859d46a5276f2f980f60ec7015223a63ab2b8d7c46c241cf861f4a26c8183ef5daf3cd61f003bfbdf98f976167bdbf59d01130fcdbcff2d1b842086720e434b6c8bc23ce8da356674ab567a0e9b0fec1b0525ca76b3aea4b9df43e63b93ba5fd2b3dba63aa1063e217fb8a107fdc8c8ed5023fd9699bb52bfd56d32a377b625d37fdbcb845716825fb20cfe2c4b9f4ebca89f270390a3c3acc1e535dc4066cff2a4cfbd2c2ff2755c08af1618549b3f4dc103f515773a101da81b231a9a952a9251f584815d8ccd6659e5e627ea7375ab0e3925d55f7d5db94919c97cd6f04ae326908b263299ec254abdb20742353577ebb60075dc30247e1204fe9212950e90032763188b069f6e9ae0800ac6313873b3a680570623a8c6163c9b8c54a8f723334fe5b184a9f434b5acd71969c1a02defb290abcbf2f9f0021f474369d4bbffeb25b5445f0e9bd51ee4ca0eb50860e9f146db5cff5e8699a59c13991dd3571668f2a49f8bc182e133ea9129ddbd627dda3ff298d129f3986f92d167dbdd193d066b7fa73f904b6c4683b780969800000000001027000000000000",
+   "nullifiers": [
+    "0ac6313873b3a680570623a8c6163c9b8c54a8f723334fe5b184a9f434b5acd7",
+    "1969c1a02defb290abcbf2f9f0021f474369d4bbffeb25b5445f0e9bd51ee4ca"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529980000",
+   "owed": "529980000",
+   "markets": [
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet2",
+   "market": 1,
+   "data": "0e0a8cdb3fef3df0754101e3345ccc259d9491090d861b125e543152e0917c95bd2e3c158d0d3f0ad1017703e6e9e5a46f5bf323e809e2a00db1964d7b45797fe3193b42188506e9b7494ffa94985832e652783fa433ad553148102c2fb15a0ed60e66702c03fb2068790c053f5992191d0c76d41e43475fbe78f3e3913603cccd0e94b755a58f6b50a6a15408e461c18ec79023afad10ef075a0616c4fc5ac2972b91be108c3d671b18d0debc09925acf3f5431531a4ff6416af993429e7bd3950c282ceab0e52acb81c672a0b3f14561b8de3dfabf82a421c85252f9db4da3bf02614b52d3634e0922cf4cd962c8e8521194e2ac68794765cf950b366cbed6c91ede3212359c3a02790163e79297315be749ee260fd02327c0c04b3c072d67f925012fc84199413b8e07c6590bbc8b6e983c41fe0ba5d673bce76b3504500000282ead377c0c05b1f7a421258118c80cce9e3a090e24e1e6c6ef2164cd96643926b8255fe869f8616ea07999eab7ba21e43cf41b42868b5c8320d89ff26f2f6c2b6faf8aeca9c987c4755f6801275e513660c3516538aef9e4028d4089ccf72f404b4c00000000000000000000000000",
+   "nullifiers": [
+    "25012fc84199413b8e07c6590bbc8b6e983c41fe0ba5d673bce76b3504500000",
+    "282ead377c0c05b1f7a421258118c80cce9e3a090e24e1e6c6ef2164cd966439"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529980000",
+   "owed": "529980000",
+   "markets": [
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet3",
+   "market": 1,
+   "data": "0e046784d8a0e896aac7b6559f88fda30de2ff3ac791c478cf42d340f4b95d976c1f7414a815f8780eae4480da14bd729179c16d658ee842a86a268f982510618a2e85145ebfdd0fe365cbdc81f4c90dffc7a5d879fce94930b8671ce6cf4da5992f7bf495406ce0cc41d9fc753dc0ca8f9906df43ec3ede519a8e4de7ca04e6ed0886e41e67c6a6d1baf4e4d27aef8e7ccc3f2fa77564e4fe9517b0360a9aa5d8182946b4a21dd6fd0451599b51a4e0d010113d0c82599cd7263c7bc3c8bb034c21144ffb4ba37ca08e7682415887c152e4d883688359f6c47ec54fc00a5e17d310aad1211d34efabf0c16a006ad4219d1f557055860febe9f07ad3fb8603a599242f6d9918bef3a29af14d8455487c0784ac16f6d8aec047f935354d8364afe71e6060d059c2a3dc014f57001158e7ed9896844ebce3ee425f214e2bd5eea17329bd235f8c1ee3d61d3b06906ac88cbe9aaa9e32b9f498d61c0759b998a996092b05600b1d8534bf417fef6838d8af77016fbd6bed875c4e2dacb12217f7ae7400aea37fd348b1dcf36e063f2155c6994024ad3877bdb6a2a0b429bac6d39681404b4c00000000000000000000000000",
+   "nullifiers": [
+    "1e6060d059c2a3dc014f57001158e7ed9896844ebce3ee425f214e2bd5eea173",
+    "29bd235f8c1ee3d61d3b06906ac88cbe9aaa9e32b9f498d61c0759b998a99609"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529980000",
+   "owed": "529980000",
+   "markets": [
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "10000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet4",
+   "market": 1,
+   "data": "0e1c1f7c7ed6eb80282fc7602c0e50ba864ff6b854d50a79d87a57f6f70d8a301d201cf1ca74fece8f2eda42667e594677665c8f5a7822223df6d4ed47fe5b173f2c3d68bac3db8994f950bd1922c15a5d2043a6730b566dd85a9f55bdaaff100221cfff01682cb69ef73d0b26f7107b2ce62d8726ecaf0092fa7793dd77149cdb13778ea9410c56cba2c695b0a8b642acf818157ab84b596d09687f6d42735cb41e23bdae3d29840aced86ecb888621dad076c56c76c35455fa30c958f8a48cb0233350b5aaf68a5ad2c5d29efb024b731ea0dd03279565e618e80af6a720b97e2dd60425260d7cdcbf4067b1597a840790a902d62f486c5cdf221677c2dc9bfc0f87937234c37160224dab3778dcba6d79711763d7e5bbc9e4689de6b7e17fc213d5d3b1a6f1d5035ddddf3da84fbc913bd58cdfb6a71bff5897252be487593000d9d6794bd350c063977078e1c813b61f3f0ee8fc2963a564e15c815a9863172432a230ec01d250639ce8429c69e2b56d062680b72e8c3466f5b29e3c7265ee09fd93bd2a2391cd42816d012809da8401ce4612cfc192cd8c94ad9f97d90a06404b4c00000000001027000000000000",
+   "nullifiers": [
+    "13d5d3b1a6f1d5035ddddf3da84fbc913bd58cdfb6a71bff5897252be4875930",
+    "00d9d6794bd350c063977078e1c813b61f3f0ee8fc2963a564e15c815a986317"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet5",
+   "market": 0,
+   "data": "0e08e4d832ce7de7b50166ca6b4eb5b2468470b94ecde0902e57c2fec36b4381cc1d1a1092a68a6481af4c59ee9104ed55b9899cf6cb45f1768a54438c4bd9304c1bd6bf9b2323e39fddf3cee08b34c2f2132123bf5c24f09a266a9993f8cd35a62b2e75bfb6f9767089f0a396885879dc810c175d1dec718e9b4355ce46eae1140f146a17c5c85ade02bfe4bc703d0bafb44d2e347702768c17670e3f296418a32a23bc2ff399e30dcc0a1ce01c17481b8da41ed7ea7039c820cfd6127c4875570fe51e045bdbcfc5c936fb660b648527aa323bbf1e33b0439602418009be87bb15b15af4cc6d3bd5428ec0b8d8482c83adb274d1b84bf5378ace5045c18391cd12fe2ca99635502e4d6725179806bcbf156899b9f29be28de0ff588176f214f72426c1de6bbcc970f3e5b60223b8924a866671d756969f87db4d7fe18b58927a295e18a975d465648263578978d4e8bac0f69c428dbbae265dcfb938c0fd2b2927c18b4564b341d6c13c39c54fa6b93cb926841d3a038134a80f02a5d9ec43eb1e12c1a7029f387515b3963ec75682a48e94f28c76f8c4e3bc7f6dec7b11845c80969800000000000000000000000000",
+   "nullifiers": [
+    "2426c1de6bbcc970f3e5b60223b8924a866671d756969f87db4d7fe18b58927a",
+    "295e18a975d465648263578978d4e8bac0f69c428dbbae265dcfb938c0fd2b29"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "25000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "0",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet6",
+   "market": 2,
+   "data": "0e0825b39678d15fa5bf4f66b63f2c396a000f5f1fb80f8a61b95e1bbf03da552e00548f077ba2954e95e721f847ea5fcd88f93839d2c42e1f82383320c6e57c2f033ea5a7244f2ab29b7a58015c73c0085acff21f39a293731f6d2419c3485a5a29ea5fa0c8285500f1eb2dce1cc84820946bf0ba6ac10bf27bf4899f604b05bc0cb2dd95f663574e03a6141a92f2ef11a55ed91b46f3c49847c45bbd5f4d3ce306ff0de2aa451aa36bd5a621b42472fc306172c1cef6fb56d80311b56949803e17d15a4fe9ca78b7ec03d6405d7c66bd5d03d6000a8dfc2855679c245fdb13e422715a72936f7fe1b5615cb82cafa31a609187f3a9d950b20982349b2610c23f13b5bc4914233c3072f36f44e761de0d871b63120d1c6e23c77928cd68e336c229fea52aa26ff70218b033935beddd7e60d621db8b7e607b60387c34a0609be103119b80cb84e86f4f75f42d54f1ffd8b2397fc755ae457e02e721a68d2622e01865c1f25559a3eca43ca1d1f25446dec7345088fa4fae3be08d4bd14e3d927d1d36a9c90022e6bfa5d92bdc859f72ead69735785bf68dd8a01085e78d3778e3404b4c00000000000000000000000000",
+   "nullifiers": [
+    "29fea52aa26ff70218b033935beddd7e60d621db8b7e607b60387c34a0609be1",
+    "03119b80cb84e86f4f75f42d54f1ffd8b2397fc755ae457e02e721a68d2622e0"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "25000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "bet",
+   "label": "bet7",
+   "market": 0,
+   "data": "0e1255804861b66f370ea898e58ebf6f1b9f866a9e6b19f0a672d49f24f16634df1597bbf940566fed3918e4cead754bdab7b8c11996bc5f732c3a93eee081967213bee6cc1e186714e820e55271930cfe6aac911c4e747f8ce13cb584ca9bca58006d845d74a2ca61bc3539c861714af96cc474eebe2b2ba15a0708e0de3af5892baf73c5d46c2d14679a9a1ddef2285ea6cceecf76c5f0bd49ef181b57982a2e25ebb8f704ca70b2ca6ab0000daec6a6b9e3a0a53c1741aa1dc25fe22a26daaa0d6ef7893924c777994c8d6fe1c0e49858336e34e3b3f71e64b9cb7ac37b88fe0bcfe7ba8befaf8e5750bdec209446a9c67b6f066959a60c2990e54412ebada0032c8256bdcb3b8e8b175ba071431e6fb5235fe26ceab61450d433c25cdcd175034ef46a66e8fdc2ab889509eb7452dd63277bf8d391657bec7f94172e4c16eb0a1f0714c843d31d057ebdb0cd99a6f574c3b6bd447d8756b4d41fee03eace822714623bff3b18947adc5440a6147ba437a830ca2688c0e90177afa8bd0762e12128e5586e52b08847a1145a319a22dbc11424b2dce033087c8d79ab95377c8080969800000000000000000000000000",
+   "nullifiers": [
+    "034ef46a66e8fdc2ab889509eb7452dd63277bf8d391657bec7f94172e4c16eb",
+    "0a1f0714c843d31d057ebdb0cd99a6f574c3b6bd447d8756b4d41fee03eace82"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "35000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "clock",
+   "ts": "1002000",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "35000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "resolve",
+   "market": 0,
+   "price": "151250000000",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "35000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "resolve",
+   "market": 2,
+   "price": "19000",
+   "vault": "529970000",
+   "owed": "529970000",
+   "markets": [
+    {
+     "pool": "35000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "register0",
+   "market": 0,
+   "data": "111ec674d1f780d63a2cdbc399c35ad724018bb832fecba69d5395cab4aa1b722c129863829686e61e7745141eaa642308e70ae7ef167dc1dd98b6989b2f2dc3e80fa440f987deb766090b387fc9f63fb12c0df17abf2fcd6b70cc07d2b1456a3014aff21e7a33a89568298147fb19686e16deec3c15383ef1f058665a36e111c40c95d54c4bd6a619eb602d90ca229ce3f4d7dafa748da8e663b47d90d0d9682a0c04e3fa32b73457b951d12f9d3d62b545f803d76b1b6d8ddb6d7881a6ad77ac2e552f44bd055a0aea0089ede5b178b623e0e4f5f73409c10c069d72b83fdae12f1c33e411174fe85b74c54a55a3264787782d166812c143225e26532801be4402cf866f5e3adb659c24e4da4e04c97ba5b86469716f68044986424c976ca4e828e48e4a6b02de034b1263bc2b969d3676b43c52b07449457fc5870df91b95631205ac64e58eb1b1a043c523bb760110b3b2af96490a321c0f82d34d95359cf72032d58323dfd04e5bbdbad7c285e2d8977f24bd07b2ed9175b7bba571b24f60404b4c0000000000102700000000000014d5ebb382656142ed667ed5d1a1594c42de1ce3e22bb7b7a4d0af67983a3899",
+   "nullifiers": [
+    "28e48e4a6b02de034b1263bc2b969d3676b43c52b07449457fc5870df91b9563",
+    "1205ac64e58eb1b1a043c523bb760110b3b2af96490a321c0f82d34d95359cf7"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "5000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "register",
+   "market": 0,
+   "data": "11067fcae7ec30987b7f8bc4a50c27d1119687408cb1464d182b3396f6884166041c67c96676c6079a6cf45d01162ca094cb62f6545f2cbb231fae3de9842caad1305f66537452281b4a8fbb4fed16d5ede2c272e2277402c8c914e27b0777a7b71bcdda6dd3773a5ee3097c57770043965fb2c1312e47e41a6032fc2c823d035117cc93ff1a62f6f2e12123b7789874302173972bfaa900c0d6f6d3050dd4aec01fcdbb537d3ae76ced62b771bdd3f55a9c2232b47332770ddac09fd37464cafe238766b3ef7933213789b56df04b0cf0ffc37efee8846cfa67b3d666beadf4a5149506d7c971d3b376189764c99bd57306ecec422690a664279691d7af9304e518ee410b9fe41ac3d41edd7ccfbbedf2ecb24edb32fb2495134b1068308787151fbb32731bf4a5be56b57f56cb9884515935dcd69e4f8eed029f001df656725526f16d07dbe7d336ce4e5fcfce0376e07ce2c4b72ac289641261baeb86eff561091890813640baedd7f5bacca8a8cc359ae60632ae96129456c1d7ef651f73c08096980000000000000000000000000018a366137648b466b9cade1308b7d54e8249635292ef3cc1077489bb6e3a03e9",
+   "nullifiers": [
+    "1fbb32731bf4a5be56b57f56cb9884515935dcd69e4f8eed029f001df6567255",
+    "26f16d07dbe7d336ce4e5fcfce0376e07ce2c4b72ac289641261baeb86eff561"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "clock",
+   "ts": "1005600",
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "finalize",
+   "market": 0,
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "void",
+   "market": 2,
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "clock",
+   "ts": "1088400",
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "void",
+   "market": 1,
+   "vault": "529960000",
+   "owed": "529960000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "0",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "redeem",
+   "market": 0,
+   "data": "130ed1f9b223038232b9f5bd99dccb4202631bf5252ca3b06811f3655e23e0340300127e6f486fc9280dd91300a42c71ea4679a0bbc45bd904edef5e4264e7da032564f89ac3e371bf5c4275ee0b8fdc2ea6376468eaa56225e33ce0be0da33c4b1143d7e9447d9aa33ab9a9d353cc37428f1b08e72f95b320a5eded307f2c792b2e6c68c311746d6c2246a5bdb77a24f81ca1a04c687e885ee7464f101fd2c9d926b6e6a3026dcfb8e61bf73ccfcd23622d494ad8414c4ef5ebd7174f5d4455b710c7be9b6dcdabfc3f467a5c0dfe3646d515cf8803e0025fa40dd684126cc128132ac6fa9fd7d68fc12f29d88e60489b2aa04b17edf8e9f09228dd0836b4f8a00cfde8d118aa976a605f5f350a845eec61d57d9d4a2293fd9e8adfbea9c4e1d008d0aa6b9f16b27aa0b25cc6b281c3f7b8354febd5c8d7583876da6e789bef9c188c6b59a045920ab9961c24601242a1d1a5d6a086f1f5752ae37663d55050270e38e3b164548d491660ed25cc2120af856d9f9436ca038ed82b20225ddfe808404b4c0000000000102700000000000028c797f5f2370d6d1cbb44d794925b1034ef3367307c88f5bd4de50d76e4351d",
+   "nullifiers": [
+    "08d0aa6b9f16b27aa0b25cc6b281c3f7b8354febd5c8d7583876da6e789bef9c",
+    "188c6b59a045920ab9961c24601242a1d1a5d6a086f1f5752ae37663d5505027"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529950000",
+   "owed": "529950000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "11663333",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "0",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "refund",
+   "market": 1,
+   "data": "142887af6efadf3f41fd2bf2ff04008b4c363c3b35fd09dae27e0eca687d08ca88222e7eaefa5c8e2be5ac7faf97257fa0fe897453e8f177ed595b3c12dd7d958012b7130b7bf37415681639f8d7f81a3b41a937d252c8674de841cc7aaefedd3e2fa6f0ba6208b4397058709a4a95792b37e32bf95113fc8a57164069be34b2e21ca3660af810a05e73594322e41e87dac75fda751d31038805f817b4e7decc22219b7ffbccec83ba312ef8503cb0403276dc3b18026e59dfba4b791ffe9fa8581f808941b83ea27f33303c7b3629fa634468bef87f3a0ee125297b0c920149e42d12e4a35c32f914637969a87bc6de368aa9a7af4d2d0660402e5bd64679fc2d2b8bf21cab31cded8efb7964885b22759bdc09ec06415c83bffc30a3e132aced216299dde9d5f122691e8bd3a83ce58a7bffba7f1d1be66441c891866894f65a0ec63c865c36f71e892e6f16ff317ab08ea617cbbcffe6a4cf28806956c3d5fe117504ca10f8dc4ad14b1d0cfa87ff99e89035d6cd856b94545466605dbdcb0c404b4c00000000000000000000000000133f939fa6219b6f1e34952082ceb807e3a86db86a75b35a684eed4a79bf3fcd",
+   "nullifiers": [
+    "216299dde9d5f122691e8bd3a83ce58a7bffba7f1d1be66441c891866894f65a",
+    "0ec63c865c36f71e892e6f16ff317ab08ea617cbbcffe6a4cf28806956c3d5fe"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529950000",
+   "owed": "529950000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "11663333",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "5000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "redeem",
+   "market": 0,
+   "data": "13086b0f7274d746e6e40e5c8ebd47c2d9e50ea276b6d00be2bedab0ba53b5b976150808beb98060ccfc1ef9399ce4c4dc3d3ab2a4c020a4dc9ae54abe0b19095d042745b05500c32e34c4d32baee50dc15b0f9f7a7880c53e776c01038d61aeae23964264afb5ad8d803a52166ada81fed25a406b82ec8c02ede51eec27898a8e09b383bf27a3cf337d01298e700f3b4123e138a6080b5170eb62b1182831ca300adae51c967bf1747e0dfe71e74ddb6ff6ed0149c1b3adbf94556773d84f171c218c023df6f968885808ad922d2bfba00b0edc84c0fa117779026ac63487cc9913ac7f9df63ba262528285333e2f66b0e0324b0187bc7ed54ce092f7744aa69e19006d8198eb745d86c1936d2b37c064e9bf31d7c7bbc06473198610fb29232914ddc69fcf7202a886b5f879752f71987feb147a5ba167a3f6b66f485d4e9a24137b3a82bb105e763239c5aed6df99c20d6e98a7f9c97d0bace21713d4de437e2b7c4303cb82d3ff35732cc7745d03460d9c903595a97ff2c65c343ebbe29090809698000000000090d00300000000001f6e0f085a587092c77ca51026d8cff3fd157f5deb91248e473874c97ba35b5f",
+   "nullifiers": [
+    "14ddc69fcf7202a886b5f879752f71987feb147a5ba167a3f6b66f485d4e9a24",
+    "137b3a82bb105e763239c5aed6df99c20d6e98a7f9c97d0bace21713d4de437e"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529700000",
+   "owed": "529700000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "5000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "0",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "refund",
+   "market": 2,
+   "data": "14007911a72c14d12f60f3a4bc8235a7240faace577f9b65be8ad6a2701580fc9826fb15894703ba1c8f9c85e802a914be056eca4f45f3c0f3ef298c751b5485f414129659eefac239e48c1f6ed502ae18e03cbc89a53a97652b91ff0b697ab896107d52a20a881dd50ad73b8cd37b1d4e018e7a499ee466ccf163e596a8e9eeac02d4071c3f4a6122edfbfdccd48fc692e2bf6928d9109327b1145bd07abbda5e07272f4ba7835db668dffe58445e2cf7b1fa5b60a3e5cbaaf26045ed24407e91045ee878ddab15c9358c4e3fb2d40735fb0da39bd5462d13a3c70193db6bb2e8095a8fafeff84ce62ca9a8052c42b10fa82a47bd1f8a78f60a4067c47796c0dc1f681315ae16faa5be3eb43d1a3bf78dd73c3fe1b8061168c1371e08eb9240172fb770e3501652e4db4f3a3e8ee8eeeca682c2885af8a181fcbae102348ed82629e0b2eaeb3e8a66b37347d6a14bc9ff4da595ed86d311cc596f313329830947250b09be40e6fc40240e974987635075e7ded63f122bd74bd7b7c6f68f13dba6404b4c000000000090d003000000000016e33283a083ed1041f9c1a9b127f2de60ce3b67aa07fa0c7eec452d8b91b809",
+   "nullifiers": [
+    "2fb770e3501652e4db4f3a3e8ee8eeeca682c2885af8a181fcbae102348ed826",
+    "29e0b2eaeb3e8a66b37347d6a14bc9ff4da595ed86d311cc596f313329830947"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529450000",
+   "owed": "529450000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "5000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "refund",
+   "market": 1,
+   "data": "14059b83402a4f054e08aae78d9714a8ad03105f3ededcbf6e61631ca95f170f99165fe71cc69cd7f74774ad970e34246c50a81fafd92a9624dfd95da919852c8f1ac7b0b54f9636ebef4854c84af7944217c625c7dacfe48707b5768de5779e4f0d25bccfa64a0bfa479ab6f044c4ad8fee4b09587392858ef7d96ef54f36f4f0105ac5020b67e4900006f499654d79328f614e872e1b696c065005c4f52ac17a064b483bdfdad7d855ed84dda4029f0f79c61211fd2800054384a868c38f168919d090a18a78527780823ab2092f0d0410eb91e9b59828681e1ee73a85bc90392880c0ea33abb9b60e46f851bf91c42770824a1f34cfbe20273e1c0a14257cb818d33d7b2670e258ea0275bae444f5a902860353c20023d68d6344d6789c4938117c32703148182191ea16905243d3fde39167346d558e3b65ce845ef830743720efec1a9509ba28f268fe1d2cf8baad219d29de0949c702731a3e2d24c93066301b3939d7ad7ed624cee9efeee5ab6ebd169b9330f8db9c495dc5c4054443e4404b4c000000000000000000000000000f35be7ee2bba3b719a53a8ae4b0073afc84a376e412edbd72e59e26b40444da",
+   "nullifiers": [
+    "117c32703148182191ea16905243d3fde39167346d558e3b65ce845ef8307437",
+    "20efec1a9509ba28f268fe1d2cf8baad219d29de0949c702731a3e2d24c93066"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529450000",
+   "owed": "529450000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "10000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "refund",
+   "market": 1,
+   "data": "1420721254c7f49cdbef3a96e03de85695f4b33a7cf840755bbe291d170c3449660aae5c388f301e22b01fce93f71cc8116daf766a985439d6e7d8d7b0e0ffa0b72c80574990cbf6c3a946610c258eb354f5abd663ac853461f9cce3429d90e469091fd2654f2055981c9b9af7ca10fae1588d9c838ac44563065b634fef8916e12afa0e88212e6420635e81062e4c6c614c14c7487bf8ede714d839c84c8d03ae266123761ed2a3c6e7a141df5ab558838741c67a7ce2a81ebf16578c3e376d6904ab3bef3efa6b09d753c7d929f91b4a96cca7ea9b5617ea63ee53ea0ab0fae217250d1b3ed9d523c0c59f2930c3b470f322369c6d688f32855223e30708ac35173661881a021ea612fc78b6f6cdc93c131e6c54af61da8e806e6d4d459377aa170bb1d0a6f8a08374761617bd0b303dfb1a0030c2f9ff0c9c3dc8599ed942871ab8534d8027a9de1636470c687fa113cfa3fe1431e558851435967f1e9a325318dbc0e23997e8440dcf309b4a9b1f132a274f10b1006695c8896269a9e0e514404b4c000000000010270000000000002309e166b57a40d5daf7436fbc7d9a323c60ca89a4a5ba73b388828390f9c098",
+   "nullifiers": [
+    "170bb1d0a6f8a08374761617bd0b303dfb1a0030c2f9ff0c9c3dc8599ed94287",
+    "1ab8534d8027a9de1636470c687fa113cfa3fe1431e558851435967f1e9a3253"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529440000",
+   "owed": "529440000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "fee_above_exit",
+   "expect": 10,
+   "recipient": "1414141414141414141414141414141414141414141414141414141414141414",
+   "data": "0c1116f1e849445027918f8cc053f87a98e66d761972776082da999f7617555ece01baf97c864458d8cbc73eb37dbe1b01fef3eb51d5dfc4fdf274e1c3470faac026e648e0c7f35037a72569b31793d057c71b54578c22b5213e61cf812ddfd08f07d38c1b257dd94a1dc1d35c8123bd46ade0eab4f8b838471d4b6f18a80b41be1c765ebb871b33ff394e883110f90d0c03191ca94a1ec6f50dacfd13993317221c6c2754cbf0f02968e4a3224d88dcd0351b67ee642ea34316b9c91e56988023048c4568e355565b07f38dfbfbc53d586cc92421b84a02ab89bc8b984c64698624d078c9d8d8ec3dddfafa5db747e07830bcbdbfcadff2dcc0f16837718031b01162ce8400c6ea13d1a58f99befde9bf652aaeb1ad2b0a58bf1ecf93d41eaf3407eecc15ffef0a0e5ba77ec17d4459abb44576227d52d735edf12affb0e78ca90a23b8a347fed0e66fa1a19e8c163daec1f157715b580a09f60ec5c99e08b19a15860bea52fc0a5c06905305cdc273c67268fa889e6922929d3a74869a256053a086010000000000400d0300000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "07eecc15ffef0a0e5ba77ec17d4459abb44576227d52d735edf12affb0e78ca9",
+    "0a23b8a347fed0e66fa1a19e8c163daec1f157715b580a09f60ec5c99e08b19a"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "529440000",
+   "owed": "529440000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1414141414141414141414141414141414141414141414141414141414141414",
+   "data": "0c00f5f71d651145210520589187f10917e5c6bf8ee3cdaa740ab34e32adeee55a237c57ff3156014e321ee2dbec46207a83ed929bef49d133a180156685a580fe2ecc3310356b6a42b35ff489e3c944893c6738004f68f75f6c28c5cfb8fd744a0d96f94ff71e7d49169dabb63720a652d2268895a64a04096f223c305604e2d60e79d768239928e4ef7183352156c552bcd6e8a4740365ee8f546940a56cd22d119971402dc83e94ef9cfc6c502acfdc9b5c4cbe8186836e78ec1b72a66de56d06a97b30c67cb4770ae194ad8b792216f10de267d15affcc8e0a31063e1447442918a044c5bbd309f0f16e5e2cebaafc7e39952aefccc1f2a8437e3a3d7741d51162ce8400c6ea13d1a58f99befde9bf652aaeb1ad2b0a58bf1ecf93d41eaf3407eecc15ffef0a0e5ba77ec17d4459abb44576227d52d735edf12affb0e78ca91c83c97eeb34a952c88417891b530e8f4c851cdd61031a51c03c3ddad86ebda32b33fda1e93f9b4574b9a063e5158b32a3474a74eafe653f55d5bccb2f2dc0a770235d050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "07eecc15ffef0a0e5ba77ec17d4459abb44576227d52d735edf12affb0e78ca9",
+    "1c83c97eeb34a952c88417891b530e8f4c851cdd61031a51c03c3ddad86ebda3"
+   ],
+   "relayer": "0000000000000000000000000000000000000000000000000000000000000000",
+   "vault": "439450000",
+   "owed": "439450000",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1414141414141414141414141414141414141414141414141414141414141414",
+   "data": "0c12c4a10a55acedf9c48de517b9f5d5e6a2e2fbfe0db065553f909f1a145df87c0b98acc8b64e8eba9a49379fe4e29112f890a228576bc0e1fd900d94b9c894100f909d29b288f7a0998ad6978737e57477518bc74c998ba9ad3c7f076d23af911489031e43187de782569d8f3af17258fada950a74d250ff5a871b21bc1c55ac0572f6df66f671719c731c9156c6a560e440a9e7599b253410863ff4030a04032a35a08c9096c00884b4f00f0d2413530b1efdc15b9248f947803e965dc6e5be099011ebe3ca193005d8891f82b7422f7e91dcd14e07250962be34e1727936552a4d66ad716191bf709e83a3c692fa7f576b993464e3f78d4bc9e3f765aa8fd71e0215584be32baa539f4e074cc38268c48ab816c2b4deb37be56d3271df72600c132d292b614dedbe13f031876e6371575512a2a84e36d22db7dc951b98f573027545cf2a9d127f48e5734a802f96d2069ee50b8ff36713f6ebfc042f81a3921090f0279a32dccfa016b2bf0898ff0607a6031c41d9c9253db80f6c6f05ff07151cfe000000000090d00300000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "0c132d292b614dedbe13f031876e6371575512a2a84e36d22db7dc951b98f573",
+    "027545cf2a9d127f48e5734a802f96d2069ee50b8ff36713f6ebfc042f81a392"
+   ],
+   "relayer": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+   "vault": "422796667",
+   "owed": "422796667",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1515151515151515151515151515151515151515151515151515151515151515",
+   "data": "0c1d4d8ca83a3fefe83c46198af6e989b71a9b4d4b97d36105945bd1bd3d99312c18cd4d3b5ee03803b72737958426132a87cde0caef660a3c3a4ee03e26b796971ff37b9ae6240217014e2738131c27fb2b983689b0af7241248c5fb6fa73521a1b7371b71cb2bc4b907af1e09f96848d676497c89e3664656712d2a2798a9b7b2e870a33fb85270d93ca12407b5de35c31ba927cf0899bd689fdb1acb8e7ea2f1bd5b12d5d50b4b208edf66922693a0e2957b67e1b603855ddc1377731cef0fa29e037465ce9d0b7242468d97e599e9a0bf52ddef6b028985cbdd074338a885e0342a7b90f9d9e501087ffa7ae41bd4e4a8455ee7a5d907f21ef142c79c11efa04e3bd9a09b40ba0a2b51fec2ec7a624cd3c583ccb57d3873769cb8c1e8614b01f3f2ff2a036551e3431aacd8e8920290cd6bda840936bfc805d332eb1abef0c16b038519e195c5e7e27bb485f1006fc39c15c0d14de6e883016993466975fc91df5a0c12400f6395db6a3c1d8a86c65d6a68e3cbd870a5683a055ce31c8f87c30d810050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "1f3f2ff2a036551e3431aacd8e8920290cd6bda840936bfc805d332eb1abef0c",
+    "16b038519e195c5e7e27bb485f1006fc39c15c0d14de6e883016993466975fc9"
+   ],
+   "relayer": "0000000000000000000000000000000000000000000000000000000000000000",
+   "vault": "337806667",
+   "owed": "337806667",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1515151515151515151515151515151515151515151515151515151515151515",
+   "data": "0c17061edc5a73b2834a1cfc1243eb3b17c7f6436a8b89dfe4fd1fbd5d498b97341f4d0e11070ebd457f4ea9c141feaf115b91bca39e8d650f638b4c5873a9e77e0fab5d4e80c19a0b0c913d544bf6785ec840e160f0c4e02afe7409a1369ca7af1e5b8ae14e4f5d7cacd8122132099a9d7e99eccb2c5f1c92e96ef21b56309c13136f6e0ee492c85b5fcbaa6e76630d2e92f2d1945df86ac36fcd24fa9fb87f590bdb91bb99ed8f2119e23baf6a0e9a72eb96f619e10dd8e673019c91affc9872067f00b930c521f0224c2eae6ac78d4d478733013b52c5f006184ec702798e642f91891c4df4ef2e96906c596c95a80abb9fa3e319a601700b4f6651cdf5fba01e9f1cf72de6b69a3dcbaa32f7303f6312c54b2c74318b85ba5d0cac8b6236060addbc64617b836a88ece59590fd4bc652f4e6d6bb58dd7937ce8c864ff84c3513e16726916014f5f9c55f4d0ff82eded14ffd3e4410cca80f7818680051c6d70b8b36275300d257adff90b1855d0fce9abb56359efbe2c082c3eab4093e79b7ea99a8010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "0addbc64617b836a88ece59590fd4bc652f4e6d6bb58dd7937ce8c864ff84c35",
+    "13e16726916014f5f9c55f4d0ff82eded14ffd3e4410cca80f7818680051c6d7"
+   ],
+   "relayer": "0000000000000000000000000000000000000000000000000000000000000000",
+   "vault": "309980001",
+   "owed": "309980001",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1616161616161616161616161616161616161616161616161616161616161616",
+   "data": "0c012336d4ba0fd9d099889e9ad25ec5e8e3a6b16c55291f91818d346b7def8e7a16ea1df5ba399af4e20dde4e329b17b383a5a41d7ee32fc040f675689941000f24537261d597a1fde37138eec2609240b847ce29b2de002ea10a0272c73f97841e7cb3ffc89eb745953b89ef883dc8ffe39b3e8ef7df6ba9083abd3d7b8e7544270bf420852105573954de226ccad626c05e41e4acf6d0645150fe8e7c558d310c27dce5961078ce11632eec169bc0f031a6ecafb3085ae496c0fd2be04244c7190ccaaf6b315cf98cbf6f8a9856d5ae825ac0d1197d2f8c1b0593ef5b70e0c12dc1117d94b4dca9f23039f684479833e8a5afee2369791f791bf6da23f419210b7df3b3c6b06e8a8b895688a5d5778b70d57d47bde97d7a1409c547bd76ec7b0c9602ed9d8eab576ddf898a91a0f27ca60f01af40c13ae050cb8a1bcce8a9132f4014ae716075833c5dc261b1e07947472ac80497c60b7ee8997fa1372cca7f26513314607adaddbf57fd194496445b7f73214f8fce1fd607cb13cf6a95f67900c2eb0b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "0c9602ed9d8eab576ddf898a91a0f27ca60f01af40c13ae050cb8a1bcce8a913",
+    "2f4014ae716075833c5dc261b1e07947472ac80497c60b7ee8997fa1372cca7f"
+   ],
+   "relayer": "0000000000000000000000000000000000000000000000000000000000000000",
+   "vault": "109980001",
+   "owed": "109980001",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1717171717171717171717171717171717171717171717171717171717171717",
+   "data": "0c2110e1dff9f5359803c66f30f390ecb5c72cc6579cce3c1ffa2988062c4ee546250fafd368ccba6b82eeb9a670e2b134bc0cd62cce67508ede4d781d211096350dd3c4654262b4cab73d8010e154afc4deca97cca7c33fc055b4d610d76624fd104d5d9b15821d0229a52c202ef7acbbf319f83455351330e142725f90e7e56123b688a1010bad86f822feb1eb2ea843f0735614015a3f57b5a60f3e059b893802104b156e4d800e17a40a534963f678929e8eef02dc699139b8e1b0255cabff00dd0326a354e58beb9464dd6faea2099322b72645e885d7c3d76306138ac3002ad511c47f19f014e7e64383f0f654195ce38e3ae12266ef29774f679ddbec562a57cff92407f8e18018631e68e8ae86ad44d9f01769b290173cf252ba6641f320b1d0812e3c0b29ee7e029032873722db83926685799de2e165fcdb11c252d81ff8d52b8e8630c12d21ac9786a633d03901da2e6bb15921ecdec8510f3bb26705da66c8c7b6f63a53d731ec9f97d6ac148d55248912c8edbf3275818ce9a409f0b9f5050000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "20b1d0812e3c0b29ee7e029032873722db83926685799de2e165fcdb11c252d8",
+    "1ff8d52b8e8630c12d21ac9786a633d03901da2e6bb15921ecdec8510f3bb267"
+   ],
+   "relayer": "0000000000000000000000000000000000000000000000000000000000000000",
+   "vault": "9990001",
+   "owed": "9990001",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  },
+  {
+   "op": "spend",
+   "label": "withdraw",
+   "recipient": "1717171717171717171717171717171717171717171717171717171717171717",
+   "data": "0c1070c639b8bf2501712681d858c305cfdd91e1a182ae506f541373a33ac795c61e072ef9f94fe9e0e7a1aa24cdb8c339e9d1b4f143fd21b4a2c24eba16e7b0900d24709f4817908279c7bfb5fdd172b5253e271e1bd65da614cbf3205b95518907b187871daf4ea103d1cdfccbc2c2ab519f50739382cfe37d2bc23553ab09101b7244eebb6783196dffc588f586d8ef7f97e2b803751ce189d3cb605ae3713a03ef94dd9f0572ba53799640a813ea218780067467f7f8cec4821db095ecdaed251aced56b257e5439cb244c2525335876d7ddd5233e3c183cd33739613cb6c515b73e7da19519d5ee620a93bbd9c4bec462d99aa70bdbe37ae642674eb3e49d2efabd296f2c1c7e388ab804259aa27aaccd06a6dd27e92618ae2082cb0b3dd52fa76083059a40985ef13d7ae654ff9a5735960d454d097316e6af44ec3a873e0423b884458eb5d1830671d38fd33b339f7722b7dc2c4f56093a6cad2ead562c2abcfafc32723c7e4935b1ff593532f27dbb2f8fb8ed24c8733266160022fabf706f98000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "nullifiers": [
+    "2fa76083059a40985ef13d7ae654ff9a5735960d454d097316e6af44ec3a873e",
+    "0423b884458eb5d1830671d38fd33b339f7722b7dc2c4f56093a6cad2ead562c"
+   ],
+   "relayer": "0000000000000000000000000000000000000000000000000000000000000000",
+   "vault": "1",
+   "owed": "1",
+   "markets": [
+    {
+     "pool": "34990000",
+     "paid": "34989999",
+     "win": "15000000"
+    },
+    {
+     "pool": "15000000",
+     "paid": "15000000",
+     "win": "0"
+    },
+    {
+     "pool": "5000000",
+     "paid": "5000000",
+     "win": "0"
+    }
+   ]
+  }
+ ],
+ "final": {
+  "leaves": 47,
+  "root": "08838970d3fbc607202030a9029eae4b6329c80f099b71285347d3b25207c9bd",
+  "vault": "1",
+  "relayer": "810000",
+  "recipients": {
+   "1414141414141414141414141414141414141414141414141414141414141414": "106393333",
+   "1515151515151515151515151515151515151515151515151515151515151515": "112816666",
+   "1616161616161616161616161616161616161616161616161616161616161616": "200000000",
+   "1717171717171717171717171717171717171717171717171717171717171717": "109980000"
+  }
+ }
+}
