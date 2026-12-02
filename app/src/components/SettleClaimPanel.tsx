@@ -56,16 +56,9 @@ export function SettleClaimPanel({ market, isAmm = false }: { market: OnChainMar
     market.statAKey === PROVABLE_STAT_KEY;
 
   const settled = market.status === STATUS_SETTLED || market.status === STATUS_CLAIMED;
-  // Settlement needs FINAL match stats — before the deadline (kickoff) the
-  // oracle proof either doesn't exist or reflects a match still in play, so
-  // offering the button pre-deadline guarantees a reverted transaction (seen
-  // live: Phantom "reverted during simulation" on an upcoming fixture).
-  // Exception: the bundled demo fixture's match is already finished (its
-  // proof ships with the build), so pre-deadline settlement there succeeds —
-  // and the reproducible browser proof depends on it. The program itself
-  // stays permissionless; this is a UI gate only.
-  const deadlinePassed = Math.floor(Date.now() / 1000) >= Number(market.deadline);
-  const settleReady = deadlinePassed || usesBundledProof;
+  // The program rejects settlement before the deadline (kickoff) and any
+  // proof batch stamped before it, so the button stays locked until then.
+  const settleReady = Math.floor(Date.now() / 1000) >= Number(market.deadline);
   const canSettle = (market.status === STATUS_OPEN || market.status === STATUS_LIVE) && settleReady;
   const settleLocked = (market.status === STATUS_OPEN || market.status === STATUS_LIVE) && !settleReady;
   // claim is the sealed/parimutuel Position path — an AMM market has no

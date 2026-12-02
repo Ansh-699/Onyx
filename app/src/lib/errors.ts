@@ -33,6 +33,7 @@ const PROGRAM_ERRORS: Record<number, string> = {
   6029: "The market hasn't settled yet — LP withdrawal opens after settlement, or after the deadline + 2h grace if the market never settles.",
   6030: "This position was already redeemed.",
   6031: "LP liquidity was already withdrawn from this pool.",
+  6033: "Too early to settle: the market deadline hasn't passed, or the oracle proof predates it.",
   7000: "An account didn't match its expected derivation (client bug — please report).",
   7001: "Account owner mismatch (client bug — please report).",
   7002: "Malformed instruction data (client bug — please report).",
