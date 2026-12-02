@@ -55,11 +55,11 @@ jobs:
       - name: SDK tests (prove and verify every action with the committed keys)
         run: |
           bun install --frozen-lockfile --filter @onyx/shield
-          cd clients/shield && node --test test/*.test.ts
+          cd clients/shield && node --test test/*.test.ts && node_modules/.bin/tsc --noEmit -p .
       - name: Build the shield program
         working-directory: programs/shield
-        run: cargo build-sbf --tools-version v1.54 --sbf-out-dir ../../target/deploy
-      - name: Gate G0 (real proofs verify in the SBF program on LiteSVM)
+        run: cargo build-sbf --tools-version v1.54 --arch v0 --sbf-out-dir ../../target/deploy
+      - name: Program suite (G0 proofs, the pool replay and every rule, on LiteSVM)
         working-directory: programs/shield
         run: cargo test
 
