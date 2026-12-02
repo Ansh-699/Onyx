@@ -19,5 +19,9 @@
     "@types/node": "^22.10.0",
     "typescript": "^5.9.2"
   },
-  "sideEffects": false
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  }
 }

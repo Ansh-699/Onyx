@@ -4,7 +4,7 @@ import { ComputeBudgetProgram, PublicKey, SystemProgram, TransactionInstruction 
 import { Buffer } from "buffer";
 
 import { bigToBytes, bytesToBig } from "./note.ts";
-import { proofBytes, type Proved } from "./prove.ts";
+import type { Proved } from "./prove.ts";
 
 export const SHIELD_PROGRAM_ID = new PublicKey("9BtnRvCtCWWQMmAwNSdS8sArDwDsqm828sVMnry7QKv8");
 export const TOKEN_PROGRAM_ID = new PublicKey("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA");
@@ -280,7 +280,7 @@ const relayerKey = (p: Proved) => new PublicKey(p.extData.relayer);
 /** Instruction data of a bet: proof | root | null0 | null1 | out0 | out1 | stake u64 | fee u64. */
 export function betData(p: Proved): Buffer {
   const s = p.publicInputs;
-  return Buffer.concat([Buffer.from([IX.bet]), proofBytes(p.proof), s[0], s[1], s[2], s[3], s[4], le64(p.publicSignals[6]), le64(p.publicSignals[7])]);
+  return Buffer.concat([Buffer.from([IX.bet]), p.proof.a, p.proof.b, p.proof.c, s[0], s[1], s[2], s[3], s[4], le64(p.publicSignals[6]), le64(p.publicSignals[7])]);
 }
 
 export const betIx = (payer: PublicKey, p: Proved) =>
@@ -293,7 +293,7 @@ export function spendData(p: Proved): Buffer {
   const s = p.publicInputs;
   const tag = SPEND_TAG[p.extData.action];
   if (tag === undefined) throw new Error("not a spend action");
-  return Buffer.concat([Buffer.from([tag]), proofBytes(p.proof), s[0], s[1], s[2], s[3], le64(p.publicSignals[6]), le64(p.extData.fee), bigToBytes(p.extData.mintInner)]);
+  return Buffer.concat([Buffer.from([tag]), p.proof.a, p.proof.b, p.proof.c, s[0], s[1], s[2], s[3], le64(p.publicSignals[6]), le64(p.extData.fee), bigToBytes(p.extData.mintInner)]);
 }
 
 /** withdraw, register, redeem or refund, from the proof's extData. */

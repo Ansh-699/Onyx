@@ -1,3 +1,4 @@
+/// <reference path="./snarkjs.d.ts" />
 // Witness building, snarkjs proving, and the groth16-solana byte format.
 import * as snarkjs from "snarkjs";
 
