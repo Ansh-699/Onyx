@@ -19,6 +19,7 @@ const LINKS = [
   { href: "/create", label: "Create" },
   { href: "/leaderboard", label: "Leaderboard" },
   { href: "/portfolio", label: "Portfolio" },
+  { href: "/shield", label: "Private" },
   { href: "/how-to-trade", label: "How to trade" },
 ];
 

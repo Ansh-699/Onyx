@@ -1,0 +1,208 @@
+/* /shield: token-system styles only (vars from globals.css). Market rows reuse
+   the flat .card; the page never uses glass beyond what .card already has. */
+
+.page {
+  max-width: 880px;
+}
+
+.lede {
+  max-width: 68ch;
+  margin: 0 0 24px;
+}
+
+.gate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.gate p {
+  flex: 1 1 320px;
+  margin: 0;
+  max-width: 62ch;
+}
+
+.problem {
+  color: var(--amber);
+  background: var(--amber-dim);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+}
+
+.wallet {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.figure {
+  font-family: var(--font-mono);
+  font-size: 1.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.busy {
+  margin-left: 16px;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
+.deposit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.note {
+  font-size: 0.8rem;
+  margin: 4px 0 0;
+  max-width: 72ch;
+}
+
+.heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.heading a {
+  font-size: 0.78rem;
+}
+
+.markets {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.market h3 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  text-wrap: balance;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.facts dt {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+}
+
+.facts dd {
+  margin: 2px 0 0;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.betRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.sides {
+  display: inline-flex;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.side {
+  background: transparent;
+  color: var(--text-dim);
+  border: 0;
+  padding: 9px 16px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.side[aria-checked="true"][data-side="1"] {
+  background: var(--green-dim);
+  color: var(--green);
+}
+
+.side[aria-checked="true"][data-side="0"] {
+  background: var(--red-dim);
+  color: var(--red);
+}
+
+.side:focus-visible,
+.betRow select:focus-visible,
+.field input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.betRow select,
+.field input {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+  font: inherit;
+}
+
+.mine {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mine li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.win {
+  color: var(--green);
+  font-size: 0.85rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 520px;
+}
+
+.field input {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.privacy ul {
+  padding-left: 18px;
+  max-width: 72ch;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+@media (max-width: 520px) {
+  .facts {
+    grid-template-columns: 1fr 1fr;
+  }
+}
